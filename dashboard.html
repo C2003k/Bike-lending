@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - CycleShare</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components/header.css">
+    <link rel="stylesheet" href="css/components/buttons.css">
+    <link rel="stylesheet" href="css/pages/dashboard.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="images/logos/cycle-share-logo.svg" alt="CycleShare" class="logo">
+                <span class="brand-name">CycleShare</span>
+            </div>
+            <div class="nav-menu">
+                <a href="home.html" class="nav-link">Home</a>
+                <a href="bikes.html" class="nav-link">Browse Bikes</a>
+                <a href="about.html" class="nav-link">About</a>
+                <div class="user-menu">
+                    <img src="images/avatars/user-avatar.jpg" alt="User" class="user-avatar">
+                    <span class="user-name">John Doe</span>
+                    <div class="user-dropdown">
+                        <a href="dashboard.html" class="dropdown-item">Dashboard</a>
+                        <a href="#" class="dropdown-item">Ride History</a>
+                        <a href="#" class="dropdown-item">Payment Methods</a>
+                        <a href="#" class="dropdown-item">Settings</a>
+                        <div class="dropdown-divider"></div>
+                        <a href="index.html" class="dropdown-item logout">Logout</a>
+                    </div>
+                </div>
+            </div>
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Dashboard Header -->
+    <section class="dashboard-header">
+        <div class="container">
+            <div class="dashboard-welcome">
+                <h1>Welcome back, John!</h1>
+                <p>Ready for your next ride? Here's your cycling overview.</p>
+            </div>
+            <div class="dashboard-actions">
+                <a href="bikes.html" class="btn btn-primary">
+                    <i class="fas fa-bicycle"></i>
+                    Rent a Bike
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Stats -->
+    <section class="dashboard-stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon rides">
+                        <i class="fas fa-route"></i>
+                    </div>
+                    <div class="stat-info">
+                        <div class="stat-value">24</div>
+                        <div class="stat-label">Total Rides</div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon distance">
+                        <i class="fas fa-road"></i>
+                    </div>
+                    <div class="stat-info">
+                        <div class="stat-value">156</div>
+                        <div class="stat-label">Km Ridden</div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon carbon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <div class="stat-info">
+                        <div class="stat-value">38</div>
+                        <div class="stat-label">Kg CO2 Saved</div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon time">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="stat-info">
+                        <div class="stat-value">12.5</div>
+                        <div class="stat-label">Hours Riding</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Active Rental -->
+    <section class="active-rental">
+        <div class="container">
+            <div class="rental-card">
+                <div class="rental-header">
+                    <h2>Current Rental</h2>
+                    <div class="rental-timer">
+                        <i class="fas fa-clock"></i>
+                        <span id="rentalTimer">00:15:32</span>
+                    </div>
+                </div>
+                <div class="rental-content">
+                    <div class="bike-info">
+                        <img src="images/bikes/electric-pro.jpg" alt="Electric Pro" class="bike-image">
+                        <div class="bike-details">
+                            <h3>Electric Pro #B-247</h3>
+                            <div class="bike-specs">
+                                <span class="spec"><i class="fas fa-bolt"></i> 85% battery</span>
+                                <span class="spec"><i class="fas fa-map-marker-alt"></i> 1.2 km away</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="rental-actions">
+                        <button class="btn btn-secondary">
+                            <i class="fas fa-map"></i>
+                            Navigate
+                        </button>
+                        <button class="btn btn-primary">
+                            <i class="fas fa-lock"></i>
+                            End Ride
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recent Rides -->
+    <section class="recent-rides">
+        <div class="container">
+            <div class="section-header">
+                <h2>Recent Rides</h2>
+                <a href="#" class="view-all">View All</a>
+            </div>
+            <div class="rides-list">
+                <div class="ride-item">
+                    <div class="ride-icon">
+                        <i class="fas fa-bicycle"></i>
+                    </div>
+                    <div class="ride-details">
+                        <h4>Electric Pro #B-156</h4>
+                        <span class="ride-date">Today, 08:30 AM</span>
+                    </div>
+                    <div class="ride-stats">
+                        <span class="ride-distance">4.2 km</span>
+                        <span class="ride-duration">18 min</span>
+                    </div>
+                    <div class="ride-cost">$8.98</div>
+                </div>
+                <div class="ride-item">
+                    <div class="ride-icon">
+                        <i class="fas fa-bicycle"></i>
+                    </div>
+                    <div class="ride-details">
+                        <h4>Classic Comfort #C-089</h4>
+                        <span class="ride-date">Yesterday, 05:15 PM</span>
+                    </div>
+                    <div class="ride-stats">
+                        <span class="ride-distance">2.8 km</span>
+                        <span class="ride-duration">12 min</span>
+                    </div>
+                    <div class="ride-cost">$5.36</div>
+                </div>
+                <div class="ride-item">
+                    <div class="ride-icon">
+                        <i class="fas fa-bicycle"></i>
+                    </div>
+                    <div class="ride-details">
+                        <h4>Electric Pro #B-203</h4>
+                        <span class="ride-date">Dec 12, 2024</span>
+                    </div>
+                    <div class="ride-stats">
+                        <span class="ride-distance">6.1 km</span>
+                        <span class="ride-duration">25 min</span>
+                    </div>
+                    <div class="ride-cost">$12.25</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Favorite Locations -->
+    <section class="favorite-locations">
+        <div class="container">
+            <div class="section-header">
+                <h2>Favorite Stations</h2>
+            </div>
+            <div class="locations-grid">
+                <div class="location-card">
+                    <div class="location-header">
+                        <h3>Central Park Station</h3>
+                        <span class="bike-availability">12 bikes available</span>
+                    </div>
+                    <div class="location-distance">0.8 km away</div>
+                    <button class="btn btn-outline btn-small">Reserve Bike</button>
+                </div>
+                <div class="location-card">
+                    <div class="location-header">
+                        <h3>Downtown Plaza</h3>
+                        <span class="bike-availability">8 bikes available</span>
+                    </div>
+                    <div class="location-distance">1.2 km away</div>
+                    <button class="btn btn-outline btn-small">Reserve Bike</button>
+                </div>
+                <div class="location-card">
+                    <div class="location-header">
+                        <h3>University Campus</h3>
+                        <span class="bike-availability">15 bikes available</span>
+                    </div>
+                    <div class="location-distance">2.1 km away</div>
+                    <button class="btn btn-outline btn-small">Reserve Bike</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/main.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
